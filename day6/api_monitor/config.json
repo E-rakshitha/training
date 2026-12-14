@@ -1,0 +1,16 @@
+{
+  "settings": {
+    "default_timeout": 5,
+    "default_expected_status": 200,
+    "slow_threshold_ms": 1500
+  },
+  "endpoints": [
+    {"name": "Google", "url": "https://www.google.com"},
+    {"name": "GitHub API", "url": "https://api.github.com"},
+    {"name": "JSONPlaceholder", "url": "https://jsonplaceholder.typicode.com/posts/1"},
+    {"name": "HTTPBin 404 (expected)", "url": "https://httpbin.org/status/404", "expected_status": 404},
+    {"name": "HTTPBin 500 (fails)", "url": "https://httpbin.org/status/500"},
+    {"name": "HTTPBin Delay (timeout)", "url": "https://httpbin.org/delay/10", "timeout": 2},
+    {"name": "Invalid Host", "url": "https://this-domain-does-not-exist-12345.com"}
+  ]
+}

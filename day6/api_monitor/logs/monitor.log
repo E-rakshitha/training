@@ -1,0 +1,56 @@
+2026-12-13 10:40:56,878 [INFO] Loaded 7 endpoints from config.json
+2026-12-13 10:40:57,546 [INFO] Google | UP | code=200 | 661.66 ms | 
+2026-12-13 10:41:00,702 [WARNING] GitHub API | SLOW | code=200 | 3152.75 ms | Response slower than 1500 ms
+2026-12-13 10:41:01,788 [INFO] JSONPlaceholder | UP | code=200 | 1080.75 ms | 
+2026-12-13 10:41:05,518 [WARNING] HTTPBin 404 (expected) | SLOW | code=404 | 3729.91 ms | Response slower than 1500 ms
+2026-12-13 10:41:05,742 [WARNING] HTTPBin 500 (fails) | DOWN | code=500 | 224.37 ms | Expected 200, got 500
+2026-12-13 10:41:07,748 [WARNING] HTTPBin Delay (timeout) | TIMEOUT | code=None | None ms | No response within 2s
+2026-12-13 10:41:07,826 [WARNING] Invalid Host | ERROR | code=None | None ms | Connection error: ConnectionError
+2026-12-13 10:41:07,826 [INFO] CSV report saved: reports\monitor_report_20261213_104107.csv
+2026-12-13 10:41:52,858 [INFO] Loaded 7 endpoints from config.json
+2026-12-13 10:41:53,415 [INFO] Google | UP | code=200 | 552.12 ms | 
+2026-12-13 10:41:53,499 [INFO] GitHub API | UP | code=200 | 85.58 ms | 
+2026-12-13 10:41:54,552 [INFO] JSONPlaceholder | UP | code=200 | 1051.8 ms | 
+2026-12-13 10:41:55,233 [INFO] HTTPBin 404 (expected) | UP | code=404 | 679.45 ms | 
+2026-12-13 10:41:55,448 [WARNING] HTTPBin 500 (fails) | DOWN | code=500 | 215.79 ms | Expected 200, got 500
+2026-12-13 10:41:57,452 [WARNING] HTTPBin Delay (timeout) | TIMEOUT | code=None | None ms | No response within 2s
+2026-12-13 10:42:00,514 [WARNING] Invalid Host | ERROR | code=None | None ms | Connection error: ConnectionError
+2026-12-13 10:42:00,514 [INFO] CSV report saved: reports\monitor_report_20261213_104200.csv
+2026-12-13 10:43:41,646 [INFO] Loaded 7 endpoints from config.json
+2026-12-13 10:45:22,436 [INFO] Loaded 7 endpoints from config.json
+2026-12-13 10:45:27,895 [INFO] Loaded 7 endpoints from config.json
+2026-12-14 09:13:28,894 [INFO] Loaded 7 endpoints from config.json
+2026-12-14 09:13:30,702 [WARNING] Google | SLOW | code=200 | 1807.1 ms | Response slower than 1500 ms
+2026-12-14 09:13:30,804 [INFO] GitHub API | UP | code=200 | 101.01 ms | 
+2026-12-14 09:13:30,877 [INFO] JSONPlaceholder | UP | code=200 | 72.59 ms | 
+2026-12-14 09:13:31,708 [INFO] HTTPBin 404 (expected) | UP | code=404 | 831.14 ms | 
+2026-12-14 09:13:31,960 [WARNING] HTTPBin 500 (fails) | DOWN | code=500 | 257.92 ms | Expected 200, got 500
+2026-12-14 09:13:33,976 [WARNING] HTTPBin Delay (timeout) | TIMEOUT | code=None | None ms | No response within 2s
+2026-12-14 09:13:33,992 [WARNING] Invalid Host | ERROR | code=None | None ms | Connection error: ConnectionError
+2026-12-14 09:13:34,007 [INFO] CSV report saved: reports\monitor_report_20261214_091334.csv
+2026-12-14 09:14:04,101 [INFO] Loaded 7 endpoints from config.json
+2026-12-14 09:14:44,567 [INFO] Google | UP | code=200 | 677.37 ms | 
+2026-12-14 09:14:44,571 [INFO] CSV report saved: reports\monitor_report_20261214_091444.csv
+2026-12-14 09:47:06,583 [INFO] Loaded 7 endpoints from config.json
+2026-12-14 09:47:11,791 [INFO] Google | UP | code=200 | 561.84 ms | 
+2026-12-14 09:47:11,795 [INFO] CSV report saved: reports\monitor_report_20261214_094711.csv
+2026-12-14 12:27:23,155 [INFO] Loaded 7 endpoints from config.json
+2026-12-14 12:27:23,680 [INFO] Google | UP | code=200 | 521.21 ms | 
+2026-12-14 12:27:23,793 [INFO] GitHub API | UP | code=200 | 112.43 ms | 
+2026-12-14 12:27:23,879 [INFO] JSONPlaceholder | UP | code=200 | 85.55 ms | 
+2026-12-14 12:27:24,606 [INFO] HTTPBin 404 (expected) | UP | code=404 | 727.02 ms | 
+2026-12-14 12:27:24,831 [WARNING] HTTPBin 500 (fails) | DOWN | code=500 | 224.25 ms | Expected 200, got 500
+2026-12-14 12:27:26,845 [WARNING] HTTPBin Delay (timeout) | TIMEOUT | code=None | None ms | No response within 2s
+2026-12-14 12:27:26,921 [WARNING] Invalid Host | ERROR | code=None | None ms | Connection error: ConnectionError
+2026-12-14 12:27:26,929 [INFO] CSV report saved: reports\monitor_report_20261214_122726.csv
+2026-12-14 14:44:15,221 [INFO] Loaded 7 endpoints from config.json
+2026-12-14 15:05:23,424 [INFO] Loaded 7 endpoints from config.json
+2026-12-14 15:05:24,049 [INFO] Google | UP | code=200 | 623.46 ms | 
+2026-12-14 15:05:24,143 [INFO] GitHub API | UP | code=200 | 97.3 ms | 
+2026-12-14 15:05:24,190 [INFO] JSONPlaceholder | UP | code=200 | 48.47 ms | 
+2026-12-14 15:05:25,018 [INFO] HTTPBin 404 (expected) | UP | code=404 | 822.11 ms | 
+2026-12-14 15:05:25,283 [WARNING] HTTPBin 500 (fails) | DOWN | code=500 | 264.03 ms | Expected 200, got 500
+2026-12-14 15:05:27,299 [WARNING] HTTPBin Delay (timeout) | TIMEOUT | code=None | None ms | No response within 2s
+2026-12-14 15:05:27,409 [WARNING] Invalid Host | ERROR | code=None | None ms | Connection error: ConnectionError
+2026-12-14 15:05:27,425 [INFO] CSV report saved: reports\monitor_report_20261214_150527.csv
+2026-12-14 15:06:52,533 [INFO] Loaded 7 endpoints from config.json

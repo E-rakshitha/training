@@ -1,0 +1,8 @@
+timestamp,name,url,expected_status,status_code,response_time_ms,status,error
+2026-12-13 10:40:56,Google,https://www.google.com,200,200,661.66,UP,
+2026-12-13 10:40:57,GitHub API,https://api.github.com,200,200,3152.75,SLOW,Response slower than 1500 ms
+2026-12-13 10:41:00,JSONPlaceholder,https://jsonplaceholder.typicode.com/posts/1,200,200,1080.75,UP,
+2026-12-13 10:41:01,HTTPBin 404 (expected),https://httpbin.org/status/404,404,404,3729.91,SLOW,Response slower than 1500 ms
+2026-12-13 10:41:05,HTTPBin 500 (fails),https://httpbin.org/status/500,200,500,224.37,DOWN,"Expected 200, got 500"
+2026-12-13 10:41:05,HTTPBin Delay (timeout),https://httpbin.org/delay/10,200,,,TIMEOUT,No response within 2s
+2026-12-13 10:41:07,Invalid Host,https://this-domain-does-not-exist-12345.com,200,,,ERROR,Connection error: ConnectionError
